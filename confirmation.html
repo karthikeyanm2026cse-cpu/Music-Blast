@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Confirmed — MusicBlast 2027</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="MusicBlast Home">
+        <span class="brand-mark">MB</span>
+        <span>MusicBlast</span>
+      </a>
+
+      <nav aria-label="Confirmation navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#trailer">Trailer</a></li>
+          <li><a href="index.html#lineup">Lineup</a></li>
+          <li><a href="index.html" class="nav-cta">Festival Home</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="confirmation-section">
+    <div class="container">
+      <section class="ticket-card" id="ticketCard" aria-live="polite">
+        <span class="status-badge">&#10003; Registration Confirmed</span>
+        <h1>You're Going to MusicBlast 2027!</h1>
+        <p class="ticket-subtitle">
+          Your festival pass reservation is locked in. Save or print this confirmation page for fast gate check-in at Sunset Harbor Grounds.
+        </p>
+
+        <div class="ticket-ref-banner">
+          <div>
+            <span class="detail-label">Booking Reference</span>
+            <span class="ticket-ref-code" id="confRef">MB-2027-000000</span>
+          </div>
+          <div>
+            <span class="detail-label">Event Dates</span>
+            <span class="detail-value">July 16–18, 2027 &bull; Gates 6:00 PM</span>
+          </div>
+        </div>
+
+        <div class="details-grid">
+          <div class="detail-item">
+            <span class="detail-label">Attendee Name</span>
+            <span class="detail-value" id="confName">—</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Email Address</span>
+            <span class="detail-value" id="confEmail">—</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Phone Number</span>
+            <span class="detail-value" id="confPhone">—</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Attendee Age</span>
+            <span class="detail-value" id="confAge">—</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Selected Pass Tier</span>
+            <span class="detail-value" id="confPass">—</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Quantity &amp; Total</span>
+            <span class="detail-value" id="confTotal">—</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Favorite Stage</span>
+            <span class="detail-value" id="confStage">—</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Registered On</span>
+            <span class="detail-value" id="confDate">—</span>
+          </div>
+        </div>
+
+        <div class="confirmation-actions">
+          <button type="button" class="btn btn-primary" id="printPassBtn">Print / Save Pass</button>
+          <a href="index.html" class="btn btn-secondary">Back to Festival Page</a>
+        </div>
+      </section>
+
+      <section class="ticket-card" id="missingCard" hidden>
+        <span class="status-badge">No Active Registration Found</span>
+        <h1>Ready to Join MusicBlast 2027?</h1>
+        <p class="ticket-subtitle">
+          It looks like you opened the confirmation page directly without submitting the registration form. Complete your registration on the main page to receive your digital pass.
+        </p>
+        <div class="confirmation-actions">
+          <a href="index.html#register" class="btn btn-primary">Go to Registration Form</a>
+          <a href="index.html" class="btn btn-secondary">Back to Festival Home</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2027 MusicBlast Festival. All rights reserved.</span>
+      <span>Sunset Harbor Grounds &bull; July 16–18, 2027</span>
+    </div>
+  </footer>
+
+  <script src="js/confirmation.js"></script>
+</body>
+</html>

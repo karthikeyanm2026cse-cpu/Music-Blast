@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MusicBlast 2027 — Sound, Lights &amp; Live Energy</title>
+  <meta name="description" content="Promote your festival experience with MusicBlast 2027 — 3 days of live music, electronic headliners, video trailer, live countdown, and pass registration." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#top" aria-label="MusicBlast Home">
+        <span class="brand-mark">MB</span>
+        <span>MusicBlast</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
+        &#9776;
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navMenu">
+          <li><a href="#trailer">Trailer</a></li>
+          <li><a href="#lineup">Lineup</a></li>
+          <li><a href="#register" class="nav-cta">Register Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero + Countdown -->
+    <section class="hero">
+      <div class="container">
+        <span class="hero-badge">July 16–18, 2027 &bull; Sunset Harbor Grounds</span>
+        <h1>
+          Feel the Bass.<br />
+          <span class="gradient-text">Welcome to MusicBlast.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Three unforgettable nights of electronic anthems, indie headliners, laser-lit stages, and waterfront sunsets with 40+ artists across three colossal arenas.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#register" class="btn btn-primary">Claim Your Pass</a>
+          <a href="#trailer" class="btn btn-secondary">Watch Official Trailer</a>
+        </div>
+
+        <div class="countdown-panel" aria-live="polite">
+          <p class="countdown-label">Gates Open In</p>
+          <div class="countdown-grid" id="countdownGrid">
+            <div class="countdown-unit">
+              <span class="countdown-value" id="days">--</span>
+              <span class="countdown-name">Days</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-value" id="hours">--</span>
+              <span class="countdown-name">Hours</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-value" id="minutes">--</span>
+              <span class="countdown-name">Minutes</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-value" id="seconds">--</span>
+              <span class="countdown-name">Seconds</span>
+            </div>
+          </div>
+          <p class="countdown-status" id="countdownStatus">Target: July 16, 2027 at 6:00 PM</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Video Trailer -->
+    <section class="section" id="trailer">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Official Teaser</span>
+          <h2>Experience the MusicBlast Trailer</h2>
+          <p>Turn up your speakers and catch a glimpse of the stage production, light shows, and crowd energy awaiting you.</p>
+        </div>
+
+        <div class="trailer-card">
+          <div class="video-wrapper">
+            <video
+              id="festivalTrailer"
+              controls
+              preload="metadata"
+              playsinline
+              poster="assets/trailer-poster.svg"
+            >
+              <source src="assets/musicblast-trailer.mp4" type="video/mp4" />
+              Your browser does not support the HTML5 video tag.
+            </video>
+          </div>
+          <div class="trailer-meta">
+            <span>MusicBlast 2027 Official Aftermovie &amp; Stage Preview</span>
+            <div class="trailer-tags">
+              <span class="tag">4K Stage Visuals</span>
+              <span class="tag">360&deg; Spatial Sound</span>
+              <span class="tag">3 Nights Live</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lineup & Stages -->
+    <section class="section" id="lineup">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">2027 Lineup</span>
+          <h2>Three Stages. Zero Compromises.</h2>
+          <p>From sunset acoustic openers to midnight bass drops, every stage brings its own sonic world.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="stage-card">
+            <span class="stage-day">Day 01 &bull; Fri, Jul 16</span>
+            <h3>Solaris Mainstage</h3>
+            <ul class="artist-list">
+              <li><strong>Nova Pulse</strong> <span>10:30 PM</span></li>
+              <li><strong>Electric Mirage</strong> <span>09:00 PM</span></li>
+              <li><strong>Kairo &amp; The Echoes</strong> <span>07:30 PM</span></li>
+              <li><strong>Skylar Vane</strong> <span>06:15 PM</span></li>
+            </ul>
+          </article>
+
+          <article class="stage-card">
+            <span class="stage-day">Day 02 &bull; Sat, Jul 17</span>
+            <h3>Neon Bass Dome</h3>
+            <ul class="artist-list">
+              <li><strong>SubZero Syndicate</strong> <span>11:00 PM</span></li>
+              <li><strong>Velvet Circuit</strong> <span>09:30 PM</span></li>
+              <li><strong>Hyperion Live</strong> <span>08:00 PM</span></li>
+              <li><strong>DJ Astrid</strong> <span>06:30 PM</span></li>
+            </ul>
+          </article>
+
+          <article class="stage-card">
+            <span class="stage-day">Day 03 &bull; Sun, Jul 18</span>
+            <h3>Harbor Indie Cove</h3>
+            <ul class="artist-list">
+              <li><strong>Midnight Lanterns</strong> <span>10:00 PM</span></li>
+              <li><strong>Glass Horizon</strong> <span>08:30 PM</span></li>
+              <li><strong>Tidal Drift</strong> <span>07:00 PM</span></li>
+              <li><strong>Mina Sol</strong> <span>05:45 PM</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="section" id="register">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Festival Registration</span>
+          <h2>Reserve Your MusicBlast Pass</h2>
+          <p>Fill out your details below to lock in early-bird access. All fields are validated before issuing your digital pass.</p>
+        </div>
+
+        <div class="register-layout">
+          <aside class="pass-summary" aria-label="Pass Pricing Information">
+            <h3>Choose Your Pass Tier</h3>
+            <div class="pass-tier-list">
+              <div class="pass-tier-item">
+                <header>
+                  <span>3-Day General Pass</span>
+                  <span class="price-pill">$149</span>
+                </header>
+                <p>Full weekend access to all 3 stages, food village, and art installations.</p>
+              </div>
+              <div class="pass-tier-item">
+                <header>
+                  <span>VIP Backstage Pass</span>
+                  <span class="price-pill">$299</span>
+                </header>
+                <p>Fast-track entry, elevated viewing decks, private lounge, and exclusive merch pack.</p>
+              </div>
+              <div class="pass-tier-item">
+                <header>
+                  <span>Single-Day Pass</span>
+                  <span class="price-pill">$69</span>
+                </header>
+                <p>Any single festival day entry with full access to all stages and activations.</p>
+              </div>
+            </div>
+            <p class="countdown-status">Note: Attendees must be at least 18 years old by the event date.</p>
+          </aside>
+
+          <form class="register-form" id="registrationForm" novalidate>
+            <div class="form-alert" id="formAlert" role="alert"></div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="fullName">Full Name *</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="Alex Rivera"
+                  autocomplete="name"
+                  required
+                />
+                <span class="error-message" id="fullNameError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="alex@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="error-message" id="emailError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="phone">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+1 (555) 234-5678"
+                  autocomplete="tel"
+                  required
+                />
+                <span class="error-message" id="phoneError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="age">Age (18+) *</label>
+                <input
+                  type="number"
+                  id="age"
+                  name="age"
+                  min="18"
+                  max="110"
+                  placeholder="22"
+                  required
+                />
+                <span class="error-message" id="ageError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="passType">Pass Tier *</label>
+                <select id="passType" name="passType" required>
+                  <option value="">-- Select a pass --</option>
+                  <option value="3-Day General Pass" data-price="149">3-Day General Pass ($149)</option>
+                  <option value="VIP Backstage Pass" data-price="299">VIP Backstage Pass ($299)</option>
+                  <option value="Single-Day Pass" data-price="69">Single-Day Pass ($69)</option>
+                </select>
+                <span class="error-message" id="passTypeError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="quantity">Number of Passes (1–6) *</label>
+                <input
+                  type="number"
+                  id="quantity"
+                  name="quantity"
+                  min="1"
+                  max="6"
+                  value="1"
+                  required
+                />
+                <span class="error-message" id="quantityError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field full-width">
+                <label for="stagePreference">Favorite Stage / Music Vibe *</label>
+                <select id="stagePreference" name="stagePreference" required>
+                  <option value="">-- Choose your vibe --</option>
+                  <option value="Solaris Mainstage (EDM & Pop)">Solaris Mainstage (EDM &amp; Pop)</option>
+                  <option value="Neon Bass Dome (Bass & Techno)">Neon Bass Dome (Bass &amp; Techno)</option>
+                  <option value="Harbor Indie Cove (Indie & Live)">Harbor Indie Cove (Indie &amp; Live)</option>
+                </select>
+                <span class="error-message" id="stagePreferenceError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field full-width">
+                <div class="total-preview">
+                  <span>Estimated Total</span>
+                  <span id="estimatedTotal">$0</span>
+                </div>
+              </div>
+
+              <div class="form-field full-width">
+                <label class="checkbox-row" for="terms">
+                  <input type="checkbox" id="terms" name="terms" required />
+                  <span>I confirm that my details are accurate and I agree to the MusicBlast Festival Terms &amp; Entry Guidelines.</span>
+                </label>
+                <span class="error-message" id="termsError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field full-width">
+                <button type="submit" class="btn btn-primary">Complete Registration</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2027 MusicBlast Festival. All rights reserved.</span>
+      <span>Sunset Harbor Grounds &bull; July 16–18, 2027</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
